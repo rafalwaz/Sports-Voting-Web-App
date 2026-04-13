@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Głosowanie: Siłownia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <h1>Jaki sport uprawiasz najczęściej?</h1>
+
+    <div class="pojemnik-na-ankiety">
+
+        <div class="karta">
+            <h2>Siłownia</h2>
+            <p>Głosy: <span id="licznik-siłownia">{{ wyniki[0][1] }}</span></p>
+            <button id="btn-siłownia">Głosuj!</button>
+        </div>
+
+        <div class="karta">
+            <h2>Bieganie</h2>
+            <p>Głosy: <span id="licznik-bieganie">{{ wyniki[1][1] }}</span></p>
+            <button id="btn-bieganie">Głosuj!</button>
+        </div>
+
+        <div class="karta">
+            <h2>Piłka nożna</h2>
+            <p>Głosy: <span id="licznik-pilka">{{ wyniki[2][1]}}</span></p>
+            <button id="btn-pilka">Głosuj!</button>
+        </div>
+
+        <div class="karta">
+            <h2>Brak aktywności</h2>
+            <p>Głosy: <span id="licznik-brak">{{ wyniki[3][1]}}</span></p>
+            <button id="btn-brak">Głosuj!</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
